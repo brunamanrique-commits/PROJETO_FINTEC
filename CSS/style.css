@@ -1,0 +1,95 @@
+
+body {
+background-color: #000000 !important; 
+color: #ffffff !important;
+font-family: "Roboto", sans-serif;
+}
+
+
+.text-pink {
+color: #ff006e; !important
+}
+
+
+.btn-pink {
+background-color: #ff006e !important; 
+color: white !important; 
+border: none;
+transition: 0.2s ease;
+}
+
+
+.btn-pink:hover {
+background-color: #ff006e !important; nt
+}
+
+
+.back-arrow {
+font-size: 1.5rem;
+text-decoration: none;
+}
+
+
+input.form-control,
+select.form-select,
+textarea.form-control {
+background-color: #fbfbfb !important;
+border: 1px solid #333 !important;
+color: #b0b0b0 !important;
+border-radius: 4px;
+padding: 12px;
+}
+
+
+input::placeholder,
+textarea::placeholder {
+color: #b0b0b0 !important;
+}
+
+
+@media (max-width: 768px) {
+h2 {
+font-size: 1.4rem;
+}
+
+
+.container {
+padding: 20px 15px;
+}
+
+
+.input-group-text {
+padding: 10px 12px;
+font-size: 0.9rem;
+}
+
+
+input.form-control,
+select.form-select,
+textarea.form-control {
+font-size: 0.9rem;
+}
+
+
+.btn-pink {
+padding: 10px;
+font-size: 0.95rem;
+}
+}
+
+
+@media (max-width: 480px) {
+h2 {
+font-size: 1.2rem;
+}
+
+
+.back-arrow {
+font-size: 1.2rem;
+}
+
+
+.btn-pink {
+font-size: 0.9rem;
+}
+}
